@@ -2,6 +2,8 @@
 
 A standalone, browser-based tool for visualizing protein cross-linking mass spectrometry (XL-MS) identification results.
 
+**[Launch XL-Link in your browser](https://abnadas83ssk.github.io/XL-Link/XL-Link.html)**
+
 ## Getting started
 
 1. Download [XL-Link.html](XL-Link.html) (use **Download raw file** on GitHub) and open it in a modern web browser.
@@ -24,4 +26,4 @@ A standalone, browser-based tool for visualizing protein cross-linking mass spec
 
 Visualization inspiration: [Science Advances, doi:10.1126/sciadv.abe7999](https://doi.org/10.1126/sciadv.abe7999), Figure 1C.
 
-Version: 1.7.1
+Version: 1.7.2
